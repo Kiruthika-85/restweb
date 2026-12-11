@@ -1266,16 +1266,18 @@ if (contactForm) {
     });
 
 }
-
+```
 
 ## OUTPUT:
-restweb/home.png
-restweb/home-1.png
-restweb/menu-1.png
-restweb/menu-2.png
-restweb/admin-1.png
-restweb/admin-2.png
-restweb/contact.png
+
+![alt text](home.png)
+![alt text](home-1.png)
+![alt text](menu-1.png)
+![alt text](menu-2.png)
+![alt text](admin-1.png)
+![alt text](admin-2.png)
+![alt text](contact.png)
+
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
