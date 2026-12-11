@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Bites | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">🍴 Hostel <span>Bites</span></a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <nav id="navbar">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="administration.html">Administration</a>
+        <a class="active" href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-heading">
+    <p class="tagline">WE ARE HERE FOR YOU</p>
+    <h1>Get In <span>Touch With Us</span></h1>
+    <p>We would love to hear from you!</p>
+</section>
+
+<section class="contact-section">
+
+    <div class="contact-info">
+        <h2>Contact <span>Information</span></h2>
+
+        <div class="contact-box">
+            <h3>📍 Our Location</h3>
+            <p>
+                Hostel Bites Restaurant,<br>
+                Main Road, Near College Campus,<br>
+                Chennai, Tamil Nadu – 600 000.
+            </p>
+        </div>
+
+        <div class="contact-box">
+            <h3>📞 Phone Number</h3>
+            <p>+91 98765 43210</p>
+        </div>
+
+        <div class="contact-box">
+            <h3>✉ Email Address</h3>
+            <p>hello@hostelbites.example</p>
+        </div>
+
+        <div class="contact-box">
+            <h3>🕒 Opening Hours</h3>
+            <p>Monday – Sunday</p>
+            <p>7:00 AM – 10:00 PM</p>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send Us a <span>Message</span></h2>
+
+        <form id="contactForm">
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Subject</label>
+            <select required>
+                <option value="">Select a subject</option>
+                <option>General Enquiry</option>
+                <option>Food Feedback</option>
+                <option>Bulk Orders</option>
+                <option>Other</option>
+            </select>
+
+            <label>Your Message</label>
+            <textarea rows="5" placeholder="Write your message..." required></textarea>
+
+            <button type="submit" class="main-btn">Send Message →</button>
+        </form>
+
+        <p id="formMessage"></p>
+    </div>
+
+</section>
+
+<footer>
+    <h2>HOSTEL BITES</h2>
+    <p>We serve happiness on every plate!</p>
+    <p>© 2026 Hostel Bites. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

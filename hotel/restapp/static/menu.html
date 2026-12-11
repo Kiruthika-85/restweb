@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Bites | Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">🍴 Hostel <span>Bites</span></a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <nav id="navbar">
+        <a href="index.html">Home</a>
+        <a class="active" href="menu.html">Our Menu</a>
+        <a href="administration.html">Administration</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-heading">
+    <p class="tagline">TASTE THE HAPPINESS</p>
+    <h1>Explore Our <span>Delicious Menu</span></h1>
+    <p>Freshly prepared favourites for every food lover!</p>
+</section>
+
+<!-- VEG MENU -->
+<section class="menu-section">
+    <div class="menu-title">
+        <div>
+            <h2>🥗 Vegetarian <span>Specials</span></h2>
+            <p>Fresh, colourful and delicious!</p>
+        </div>
+        <div>
+            <button onclick="slideMenu('veg-menu',-1)">❮</button>
+            <button onclick="slideMenu('veg-menu',1)">❯</button>
+        </div>
+    </div>
+
+    <div class="menu-slider" id="veg-menu">
+
+        <div class="dish-card">
+            <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600" alt="Masala Dosa">
+            <div class="dish-info">
+                <span class="veg-label">VEG</span>
+                <h3>Masala Dosa</h3>
+                <p>Crispy dosa with potato masala.</p>
+                <h4>₹70</h4>
+            </div>
+        </div>
+
+        <div class="dish-card">
+            <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600" alt="Paneer">
+            <div class="dish-info">
+                <span class="veg-label">VEG</span>
+                <h3>Paneer Butter Masala</h3>
+                <p>Paneer in creamy tomato gravy.</p>
+                <h4>₹130</h4>
+            </div>
+        </div>
+
+        <div class="dish-card">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600" alt="Meals">
+            <div class="dish-info">
+                <span class="veg-label">VEG</span>
+                <h3>South Indian Meals</h3>
+                <p>Traditional delicious lunch.</p>
+                <h4>₹100</h4>
+            </div>
+        </div>
+
+       
+
+        <div class="dish-card">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600" alt="Samosa">
+            <div class="dish-info">
+                <span class="veg-label">VEG</span>
+                <h3>Punjabi Samosa</h3>
+                <p>Golden crispy snack.</p>
+                <h4>₹25</h4>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="see-more" onclick="showMore('veg-more',this)">See More Veg Dishes +</button>
+
+    <div id="veg-more" class="more-dishes" hidden>
+        <div>Idli & Sambar <b>₹40</b></div>
+        <div>Gobi 65 <b>₹90</b></div>
+        <div>Veg Fried Rice <b>₹100</b></div>
+        <div>Chilli Paneer <b>₹120</b></div>
+    </div>
+</section>
+
+<!-- NON VEG MENU -->
+<section class="menu-section">
+    <div class="menu-title">
+        <div>
+            <h2>🍗 Non-Vegetarian <span>Specials</span></h2>
+            <p>Hearty meals with unforgettable taste!</p>
+        </div>
+        <div>
+            <button onclick="slideMenu('nonveg-menu',-1)">❮</button>
+            <button onclick="slideMenu('nonveg-menu',1)">❯</button>
+        </div>
+    </div>
+
+    <div class="menu-slider" id="nonveg-menu">
+
+        <div class="dish-card">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600" alt="Chicken Biryani">
+            <div class="dish-info">
+                <span class="nonveg-label">NON-VEG</span>
+                <h3>Chicken Biryani</h3>
+                <p>Classic aromatic chicken biryani.</p>
+                <h4>₹150</h4>
+            </div>
+        </div>
+
+        <div class="dish-card">
+            <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600" alt="Chicken Curry">
+            <div class="dish-info">
+                <span class="nonveg-label">NON-VEG</span>
+                <h3>Chicken Curry</h3>
+                <p>Homestyle spicy chicken curry.</p>
+                <h4>₹140</h4>
+            </div>
+        </div>
+
+        <div class="dish-card">
+            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600" alt="Fish">
+            <div class="dish-info">
+                <span class="nonveg-label">NON-VEG</span>
+                <h3>Fish Fry</h3>
+                <p>Deliciously spiced fish fry.</p>
+                <h4>₹160</h4>
+            </div>
+        </div>
+
+        <div class="dish-card">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600" alt="Chicken 65">
+            <div class="dish-info">
+                <span class="nonveg-label">NON-VEG</span>
+                <h3>Chicken 65</h3>
+                <p>Crunchy and spicy favourite.</p>
+                <h4>₹120</h4>
+            </div>
+        </div>
+
+        <div class="dish-card">
+            <img src="https://images.unsplash.com/photo-1530469912745-a215c6b256ea?w=600" alt="Egg Fried Rice">
+            <div class="dish-info">
+                <span class="nonveg-label">NON-VEG</span>
+                <h3>Egg Fried Rice</h3>
+                <p>Wok-tossed rice with egg.</p>
+                <h4>₹110</h4>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="see-more" onclick="showMore('nonveg-more',this)">See More Non-Veg Dishes +</button>
+
+    <div id="nonveg-more" class="more-dishes" hidden>
+        <div>Egg Dosa <b>₹70</b></div>
+        <div>Pepper Chicken <b>₹160</b></div>
+        <div>Fish Curry <b>₹150</b></div>
+        <div>Chicken Fried Rice <b>₹130</b></div>
+    </div>
+</section>
+
+<footer>
+    <h2>HOSTEL BITES</h2>
+    <p>Good Food. Good Mood!</p>
+    <p>© 2026 Hostel Bites. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
