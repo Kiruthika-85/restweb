@@ -426,6 +426,7 @@ footer p {
 }
 
 .ceo-image {
+    display:flex;
     position: relative;
     border: 3px solid var(--orange);
     border-radius: 12px;
